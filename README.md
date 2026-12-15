@@ -11,3 +11,6 @@ Economista centrado en Ciencia de Datos, Análisis Estadístico y Desarrollo de 
 - **Análisis Estadístico y Econometría:** R, Stata, Python
 - **Visualización y BI:** Power BI, R Shiny
 - **Herramientas de Desarrollo y Reportes:** Git/GitHub, SQL, LaTeX (Overleaf)
+
+## 📂 Proyectos
+- **[Ley de Okun en Colombia, 1994-2026](https://github.com/JoseLCamacho/ley-okun-colombia)**: réplica y actualización de Flórez, Pulido y Ramos (2018, Banco de la República) con raíz unitaria, MCO, ADL, VAR y VECM en Python.
